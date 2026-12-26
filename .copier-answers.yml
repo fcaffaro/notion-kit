@@ -1,0 +1,11 @@
+# Modifica gestita da Copier; non editare a mano.
+_commit: v1.4.0
+_src_path: https://github.com/fcaffaro/python-backend-template.git
+database: none
+description: 'Libreria per usare Notion da Python con valori normali: database, pagine
+    e testi'
+github_ci: false
+project_name: Notion Kit
+python_version: '3.12'
+slug: notion_kit
+ui: none
